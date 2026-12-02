@@ -1,0 +1,377 @@
+html {
+    /*   Estilos   */
+    scroll-behavior: smooth; /* Rolagem suave */
+}
+
+* {
+    /*  Dimensões  */
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Nunito", sans-serif;
+}
+ 
+body {
+    /* Estilos */
+    background-color: #FFFCF7;
+}
+
+.cabecalho {
+    /* Dimensões*/
+    margin: 0 5%;
+    height: 85px;
+
+    /* Posicionamento*/
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.logo {
+    /* Dimensões*/
+    width: 65px;
+    height: 65px;
+}
+
+.logo img {
+    /* Dimensões */
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.barra-navegacao {
+    /* Dimensões */
+    width: 70%;
+    height: 100%;
+
+    /* Posicionamento */
+    display: flex;
+    align-items: center;
+}
+
+.barra-navegacao ul {
+    /* Dimensões */
+    width: 100%;
+
+    /* Posicionamento */
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    
+    /* Textos */
+    list-style: none;
+    font-weight: 400;
+    font-size: 20px;
+}
+
+.barra-navegacao a {
+    /* Dimensões */
+    padding: 5px;
+
+    /* Textos */
+    color: #2E3A46;
+    text-decoration: none;
+}
+
+.barra-navegacao a:hover {
+    /* Estilos */
+    color: #A1B5D8;
+    border-bottom: solid 5px #738290;
+}
+
+main {
+    /* Dimensões */
+    margin: 0 5%;
+}
+
+.secao-agendamento {
+    /* Dimensões */
+    margin: 30px auto;
+    width: 650px;
+    min-height: 85vh;
+    padding: 0 5%;
+}
+
+.secao-agendamento h1 {
+    /* Dimensões */
+    margin: 30px 0;
+
+    /* Textos */
+    font-weight: bold;
+    font-size: 64px;
+    color: #2E3A46;
+    text-align: center;
+}
+
+.secao-agendamento__titulo {
+    /* Dimensões*/
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 30px;
+
+    /* Posicionamento */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+
+    /* Estilos */
+    background-color: #738290;
+    border-radius: 10px;
+
+}
+
+.secao-agendamento__titulo p {
+    /* Textos */
+    font-weight: lighter;
+    font-size: 24px;
+    color: #FFFCF7;
+    text-align: center;
+}
+
+.secao-agendamento__titulo h2 {
+    /* Textos */
+    font-weight: bolder;
+    font-size: 36px;
+    color: #FFFCF7;
+    text-align: center;
+}
+
+.secao-agendamento__formulario {
+    /* Dimensões */
+    width: 100%;
+    height: 100%;
+
+    /* Posicionamento */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+
+}
+
+.secao-agendamento__campo {
+    /* Dimensões */
+    width: 100%;
+    padding: 16px;
+
+    /* Textos */
+    font-size: 18px;
+    color: #2E3A46;
+
+    /* Estilos */
+    background-color: #FFFCF7;
+    border: 1px solid #2E3A46;
+    border-radius: 10px;
+    outline: none;
+}
+
+.secao-agendamento__campo::placeholder {
+    color: #5A6B7A;
+}
+
+.secao-agendamento__campo:user-valid {
+    background-color: #C2D8B9;
+}
+
+.secao-agendamento__campo:user-invalid {
+    background-color: #E8A9A1;
+    box-shadow: 0 0 0 2px #C0392B;
+}
+
+.secao-agendamento__campo:focus {
+    box-shadow: 0 0 0 2px #2E3A46;
+}
+
+.secao-agendamento__campo:focus::placeholder {
+    font-weight: 700;
+}
+
+.secao-agendamento__campo:focus:not(:placeholder-shown) {
+    background-color: #A1B5D8;
+    font-weight: 700;
+}
+
+.secao-agendamento__enviar {
+    /* Dimensões */
+    width: 100%;
+    padding: 16px;
+
+    /* Textos */
+    font-size: 20px;
+    font-weight: 700;
+    color: #FFFCF7;
+
+    /* Estilos */
+    background-color: #738290;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.secao-agendamento__enviar:hover {
+    background-color: #A1B5D8;
+    color: #2E3A46;
+}
+
+.secao-agendamento__enviar:active {
+    background-color: #2E3A46;
+    color: #FFFCF7;
+}
+
+.secao-agendamento__enviar:focus-visible {
+    outline: 3px solid #2E3A46;
+    outline-offset: 3px;
+}
+
+.secao-agendamento__formulario:invalid .secao-agendamento__enviar {
+    background-color: #C2D8B9;
+    color: #FFFCF7;
+    cursor: not-allowed;
+}
+
+.secao-contato {
+    /* Dimensões */
+    margin-top: 60px;
+    width: 100%;
+    min-height: 85vh ;
+
+    /*Posicionamento*/
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: stretch;
+}
+
+.secao-contato__horario {
+    /* Dimensões */
+    width: 35%;
+    height: auto;
+
+    /* Posicionamento */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.secao-contato__horario h2 {
+    margin-bottom: 10px;
+    font-weight: bolder;
+    font-size: 28px;
+    color: #2E3A46;
+    text-align: center;
+}
+
+.secao-contato__horario img {
+   /* Dimensões */
+    width: 100%;
+    flex: 1;
+    min-height: 0;
+
+    /* Posicionamento */
+    object-fit: cover;
+
+    /* Estilos */
+    border: 2px solid #2E3A46;
+    border-radius: 10px;
+}
+
+.secao-contato__mapa {
+    /* Dimensões */
+    width: 60%;
+    height: auto;
+
+    /* Posicionamento */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.secao-contato__mapa h2 {
+    margin-bottom: 10px;
+    font-weight: bolder;
+    font-size: 28px;
+    color: #2E3A46;
+    text-align: center;
+}
+
+.secao-contato__mapa img {
+    /* Dimensões */
+    width: 100%;
+    flex: 1;
+    min-height: 0;
+
+    /* Posicionamento */
+    object-fit: cover;
+
+    /* Estilos */
+    border: 2px solid #2E3A46;
+    border-radius: 10px;
+}
+
+
+.rodape {
+    /* Dimensões*/
+    margin-top: 80px;
+    height: auto;
+
+    /* Posicionamento*/
+    display: flex;
+    flex-direction: column;
+}
+
+.rodape__barra {
+    /* Dimensões */
+    padding: 24px 5%;
+    background-color: #95ADD3;
+
+    /* Posicionamento */
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.rodape__barra p {
+    /* Textos */
+    font-weight: bold;
+    font-size: 18px;
+    color: #FFFCF7
+}
+
+.rodape__redes {
+    /* Posicionamento */
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 24px;
+
+    /* Textos */
+    list-style: none;
+}
+
+.rodape__redes a {
+    /* Posicionamento */
+    display: flex;
+}
+
+.rodape__redes img {
+    /* Dimensões */
+    width: 36px;
+    height: auto;
+}
+
+.rodape__banner {
+    /* Dimensões */
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+
+    /* Posicionamento */
+    display: block;
+}

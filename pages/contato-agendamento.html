@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/style/contato-agendamento.css">
+    <title>VetCare | Agendamento</title>
+</head>
+<body>
+    <header class="cabecalho">
+
+        <a class="logo" href="index.html">
+            <img src="/assets/logo-vetcare.png" alt="Logo da VetCare">
+        </a>
+
+        <nav class="barra-navegacao">
+            <ul>
+                <li>
+                    <a href="/index.html">
+                        Home
+                    </a>
+                </li>
+                <li>
+                    <a href="servicos.html">
+                        Serviços
+                    </a>
+                </li>
+                <li>
+                    <a href="veterinarios.html">
+                        Veterinários
+                    </a>
+                </li>
+                <li>
+                    <a href="contato-agendamento.html">
+                        Contato
+                    </a>
+                </li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <main>
+       <section class="secao-agendamento"> 
+       
+            <h1>Agendamento</h1>
+
+            <div class="secao-agendamento__titulo">
+                <p>Seu pet em boas mãos</p>
+                <h2>Agende uma consulta</h2>
+            </div>
+
+            <form class="secao-agendamento__formulario">
+                <input class="secao-agendamento__campo" type="text" name="nome" placeholder="Nome" aria-label="Nome" required minlength="3">
+
+                <input class="secao-agendamento__campo" type="tel" name="telefone" placeholder="Número de Telefone" aria-label="Número de Telefone" required pattern="[0-9\s\(\)\+\-]{8,}">
+
+                <input class="secao-agendamento__campo" type="email" name="email" placeholder="Email" aria-label="Email" required>
+
+                <input class="secao-agendamento__campo" type="text" name="especie" placeholder="Espécie" aria-label="Espécie" required>
+                
+                <input class="secao-agendamento__campo" type="date" name="data" aria-label="Data" required>
+
+                <button class="secao-agendamento__enviar" type="submit">Agendar</button>
+            </form>
+
+
+        </section>
+
+        <section class="secao-contato">
+            <div class="secao-contato__horario">
+                <h2>Horário de Funcionamento</h2>
+                <img src="/assets/Horário de Funcionamento VetCare.png" alt="">
+            </div>
+            <div class="secao-contato__mapa">
+                <h2>Nossa Localização</h2>
+                <img src="/assets/Mapa do Bairro com Clínica Veterinária VetCare.png" alt="">
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="rodape">
+
+        <div class="rodape__barra">
+            <p>&copy; VetCare. Todos os direitos reservados</p>
+
+            <ul class="rodape__redes">
+                <li>
+                    <a href="#">
+                        <img src="/assets/instagram-icone.svg" alt="Instagram">
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <img src="/assets/whatsapp-icone.svg" alt="WhatsApp">
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <img src="/assets/linkedin-icone.svg" alt="LinkedIn">
+                    </a>
+                </li>
+            </ul>
+        </div>
+
+        <img class="rodape__banner" src="/assets/Banner VetCare com Labrador sorridente.png" alt="Cachorro labrador sorrindo ao lado do nome VetCare">
+
+    </footer>
+    
+</body>
+</html>
