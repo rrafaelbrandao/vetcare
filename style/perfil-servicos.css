@@ -164,19 +164,60 @@ main {
 .rodape {
     /* Dimensões*/
     margin-top: 80px;
-    width: 100%;
     height: auto;
 
     /* Posicionamento*/
+    display: flex;
+    flex-direction: column;
+}
+
+.rodape__barra {
+    /* Dimensões */
+    padding: 24px 5%;
+    background-color: #95ADD3;
+
+    /* Posicionamento */
     display: flex;
     flex-direction: row;
     justify-content: space-between;
     align-items: center;
 }
 
-.rodape img {
+.rodape__barra p {
+    /* Textos */
+    font-weight: bold;
+    font-size: 18px;
+    color: #FFFCF7
+}
+
+.rodape__redes {
+    /* Posicionamento */
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 24px;
+
+    /* Textos */
+    list-style: none;
+}
+
+.rodape__redes a {
+    /* Posicionamento */
+    display: flex;
+}
+
+.rodape__redes img {
+    /* Dimensões */
+    width: 36px;
+    height: auto;
+}
+
+.rodape__banner {
     /* Dimensões */
     width: 100%;
     height: auto;
-    object-fit: cover; 
+    object-fit: cover;
+
+    /* Posicionamento */
+    display: block;
 }
