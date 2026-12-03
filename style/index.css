@@ -202,6 +202,7 @@ main {
 .secao-sobre h2 {
     /* Dimensões */
     margin-bottom: 30px;
+
     /* Textos */
     font-weight: bold;
     font-size: 48px;
@@ -219,7 +220,7 @@ main {
     gap: 50px;
 }
 
-.secao-sobre__imagem{
+.secao-sobre__imagem {
     /* Dimensões */
     flex: 1;
 }
@@ -284,8 +285,9 @@ main {
 }
 
 .secao-estrutura h2 {
-     /* Dimensões */
+    /* Dimensões */
     margin-bottom: 30px;
+
     /* Textos */
     font-weight: bold;
     font-size: 48px;
@@ -419,4 +421,195 @@ main {
 
     /* Posicionamento */
     display: block;
+}
+
+@media (max-width: 768px) {
+    html {
+        /* Dimensões */
+        overflow-x: hidden;
+    }
+
+    body {
+        /* Dimensões */
+        overflow-x: hidden;
+    }
+
+    .cabecalho {
+        /* Dimensões */
+        margin: 0;
+        height: auto;
+
+        /* Posicionamento */
+        flex-direction: column;
+        gap: 30px;
+
+    }
+
+    .barra-navegacao {
+        /* Dimensões */
+        width: 100%;
+    }
+
+    .barra-navegacao ul {
+        /* Posicionamento */
+        justify-content: space-around;
+
+        /* Textos */
+        font-size: 16px;
+    }
+
+    .secao-principal {
+        /* Dimensões */
+        min-height: auto;
+        margin-top: 30px;
+    }
+
+    .secao-principal__titulo {
+        /* Posicionamento */
+        flex-direction: column;
+    }
+
+    .secao-principal__titulo img { /* Retirando os ícones */
+        /* Posicionamento */
+        display: none;
+    }
+
+    .secao-principal__titulo h1 {
+        /* Textos */
+        font-size: 48px;
+    }
+
+    .secao-principal__banner img:not(.foto-principal) { /* Mantendo somente a foto principal */
+        /* Posicionamento */
+        display: none;
+    }
+
+    .secao-principal__banner .foto-principal {
+        /* Dimensões */
+        width: 80%;
+    }
+
+    .secao-principal h2 {
+        /* Textos */
+        font-size: 24px;
+    }
+
+    .secao-principal__botoes {
+        /* Dimensões */
+        margin-top: 25px;
+        /* Posicionamento */
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .secao-principal__botoes li {
+        /* Dimensões */
+        width: 100%;
+    }
+
+    .secao-principal__botoes a {
+        height: 40px;
+    }
+
+    .secao-sobre {
+        /* Dimensões */
+        min-height: auto;
+        margin-top: 30px;
+    }
+
+    .secao-sobre h2 {
+        /* Dimensões */
+        margin-bottom: 15px;
+
+        /* Textos*/
+        font-size: 36px;
+        text-align: center;
+    }
+
+    .secao-sobre__conteudo {
+        /* Posicionamento */
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+    }
+    .secao-sobre__imagem {
+        /* Dimensões */
+        width: 100%;
+
+        /* Posicionamento */
+        display: flex;
+        justify-content: center;
+    }
+
+    .secao-sobre__imagem img {
+        /* Posicionamento */
+        width: 80%;
+    }
+
+    .secao-sobre__detalhes {
+        /* Posicionamento */
+        align-items: center;
+
+    }
+
+    .secao-sobre__detalhes img {
+        /* Posicionamento */
+        display: none;
+    }
+
+    .secao-sobre__detalhes p {
+        /* Textos */
+        font-size: 16px;
+    }
+
+    .secao-sobre__detalhes a {
+        /* Dimensões */
+        margin-top: 30px;
+    }
+
+    .secao-estrutura {
+        /* Dimensões */
+        min-height: auto;
+        margin-top: 30px;
+    }
+
+    .secao-estrutura h2 {
+        /* Dimensões */
+        margin-bottom: 15px;
+
+        /* Textos*/
+        font-size: 36px;
+        text-align: center;
+    }
+
+    .secao-estrutura__conteudo {
+        /* Posicionamento */
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .secao-estrutura__imagem {
+        /* Dimensões */
+        width: 100%;
+    }
+
+    .secao-estrutura__detalhes {
+        /* Dimensões */
+        width: 100%;
+    }
+
+    .rodape {
+        /* Dimensões */
+        margin-top: 60px;
+    }
+
+    .rodape__barra p {
+        /* Textos */
+        font-size: 12px;
+    }
+
+    .rodape__redes img {
+        /* Dimensões */
+        width: 18px;
+    }
 }

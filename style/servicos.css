@@ -257,3 +257,78 @@ main {
     /* Posicionamento */
     display: block;
 }
+
+@media (max-width: 768px) {
+    html {
+        /* Dimensões */
+        overflow-x: hidden;
+    }
+
+    body {
+        /* Dimensões */
+        overflow-x: hidden;
+    }
+
+    .cabecalho {
+        /* Dimensões */
+        margin: 0;
+        height: auto;
+
+        /* Posicionamento */
+        flex-direction: column;
+        gap: 30px;
+
+    }
+
+    .barra-navegacao {
+        /* Dimensões */
+        width: 100%;
+    }
+
+    .barra-navegacao ul {
+        /* Posicionamento */
+        justify-content: space-around;
+
+        /* Textos */
+        font-size: 16px;
+    }
+
+    .secao-principal h1 {
+        /* Textos */
+        font-size: 48px;
+    }
+
+    .secao-principal__cards {
+        /* Posicionamento */
+        flex-direction: column;
+    }
+
+    .secao-principal__card {
+        /* Dimensões */
+        width: 80%;
+
+        /* Estilos */
+        border-top: 15px solid #A1B5D8;
+        border-radius: 50px;
+    }
+
+    .secao-principal__botoes {
+        /* Posicionamento */
+        display: none;
+    }
+
+    .rodape {
+        /* Dimensões */
+        margin-top: 60px;
+    }
+
+    .rodape__barra p {
+        /* Textos */
+        font-size: 12px;
+    }
+
+    .rodape__redes img {
+        /* Dimensões */
+        width: 18px;
+    }
+}
