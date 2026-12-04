@@ -169,6 +169,15 @@ main {
     border-radius: 10px;
 }
 
+.secao-principal a:hover {
+    /* Textos */
+    color: #2E3A46;
+
+    /* Estilos */
+    background-color: #A1B5D8
+}
+
+
 .rodape {
     /* Dimensões*/
     margin-top: 80px;
@@ -228,4 +237,103 @@ main {
 
     /* Posicionamento */
     display: block;
+}
+
+@media (max-width: 768px) {
+    html {
+        /* Dimensões */
+        overflow-x: hidden;
+    }
+
+    body {
+        /* Dimensões */
+        overflow-x: hidden;
+    }
+
+    .cabecalho {
+        /* Dimensões */
+        margin: 0;
+        height: auto;
+
+        /* Posicionamento */
+        flex-direction: column;
+        gap: 30px;
+
+    }
+
+    .barra-navegacao {
+        /* Dimensões */
+        width: 100%;
+    }
+
+    .barra-navegacao ul {
+        /* Posicionamento */
+        justify-content: space-around;
+
+        /* Textos */
+        font-size: 16px;
+    }
+
+    .secao-principal {
+        /* Dimensões */
+        margin-top: 60px;
+        width: 100%;
+        height: auto;
+
+        /* Posicionamento */
+        flex-direction: column;
+        justify-content: start;
+    }
+
+    .secao-principal__imagem {
+        /* Dimensões */
+        flex: none;
+        width: 100%;
+        max-height: 100%;
+    }
+
+    .secao-principal__descricao {
+        /* Posicionamento */
+        align-items: center;
+        justify-content: space-around;
+        gap: 30px;
+    }
+
+    .secao-principal h2 {
+        /* Textos */
+        font-size: 28px;
+        text-align: center;
+    }
+
+    .secao-principal h1 {
+        /* Textos */
+        font-size: 42px;
+        text-align: center;
+    }
+
+    .secao-principal p {
+        /* Textos */
+        font-size: 18px;
+        text-align: left;
+    }
+
+    .secao-principal a {
+        /* Dimensões */
+        width: 100%;
+    }
+
+    .rodape {
+        /* Dimensões */
+        margin-top: 60px;
+    }
+
+    .rodape__barra p {
+        /* Textos */
+        font-size: 12px;
+    }
+
+    .rodape__redes img {
+        /* Dimensões */
+        width: 18px;
+    }
 }

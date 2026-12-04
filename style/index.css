@@ -1,6 +1,7 @@
 html {
     /*   Estilos   */
-    scroll-behavior: smooth; /* Rolagem suave */
+    scroll-behavior: smooth;
+    /* Rolagem suave */
 }
 
 * {
@@ -10,7 +11,7 @@ html {
     box-sizing: border-box;
     font-family: "Nunito", sans-serif;
 }
- 
+
 body {
     /* Estilos */
     background-color: #FFFCF7;
@@ -61,7 +62,7 @@ body {
     flex-direction: row;
     align-items: center;
     justify-content: space-between;
-    
+
     /* Textos */
     list-style: none;
     font-weight: 400;
@@ -177,7 +178,6 @@ main {
     width: 100%;
     height: 80px;
     padding: 30px;
-    background-color: #738290;
 
     display: flex;
     flex-direction: row;
@@ -190,6 +190,15 @@ main {
 
     /* Estilos */
     border-radius: 10px;
+    background-color: #738290;
+}
+
+.secao-principal__botoes a:hover {
+    /* Textos */
+    color: #2E3A46;
+
+    /* Estilos */
+    background-color: #A1B5D8;
 }
 
 .secao-sobre {
@@ -273,8 +282,13 @@ main {
     color: #2E3A46;
 
     /* Estilos */
-    border: 2px solid #738290;;
+    border: 2px solid #738290;
     border-radius: 10px;
+}
+
+.secao-sobre__detalhes a:hover {
+    /* Estilos */
+    background-color: #a1b5d890;
 }
 
 .secao-estrutura {
@@ -302,7 +316,8 @@ main {
     /* Posicionamento */
     display: flex;
     flex-direction: row;
-    align-items: stretch; /* Garante que imagem e detalhes tenham a mesma altura */
+    align-items: stretch;
+    /* Garante que imagem e detalhes tenham a mesma altura */
     gap: 50px;
 }
 
@@ -319,7 +334,7 @@ main {
     /* Dimensões */
     width: 100%;
     height: auto;
-    object-fit: cover; 
+    object-fit: cover;
 }
 
 .secao-estrutura__detalhes {
@@ -336,8 +351,8 @@ main {
     /* Posicionamento */
     display: flex;
     flex-direction: column;
-    justify-content: space-between; 
-    gap: 12px; 
+    justify-content: space-between;
+    gap: 12px;
 
     /* Textos */
     list-style: none;
@@ -348,7 +363,7 @@ main {
 }
 
 .secao-estrutura__detalhes li {
-    flex: 1; 
+    flex: 1;
     width: 100%;
     padding: 16px 24px;
 
@@ -469,7 +484,8 @@ main {
         flex-direction: column;
     }
 
-    .secao-principal__titulo img { /* Retirando os ícones */
+    .secao-principal__titulo img {
+        /* Retirando os ícones */
         /* Posicionamento */
         display: none;
     }
@@ -479,7 +495,8 @@ main {
         font-size: 48px;
     }
 
-    .secao-principal__banner img:not(.foto-principal) { /* Mantendo somente a foto principal */
+    .secao-principal__banner img:not(.foto-principal) {
+        /* Mantendo somente a foto principal */
         /* Posicionamento */
         display: none;
     }
@@ -532,6 +549,7 @@ main {
         align-items: center;
         gap: 30px;
     }
+
     .secao-sobre__imagem {
         /* Dimensões */
         width: 100%;

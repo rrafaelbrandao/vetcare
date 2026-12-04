@@ -1,6 +1,7 @@
 html {
     /*   Estilos   */
-    scroll-behavior: smooth; /* Rolagem suave */
+    scroll-behavior: smooth;
+    /* Rolagem suave */
 }
 
 * {
@@ -10,7 +11,7 @@ html {
     box-sizing: border-box;
     font-family: "Nunito", sans-serif;
 }
- 
+
 body {
     /* Estilos */
     background-color: #FFFCF7;
@@ -61,7 +62,7 @@ body {
     flex-direction: row;
     align-items: center;
     justify-content: space-between;
-    
+
     /* Textos */
     list-style: none;
     font-weight: 400;
@@ -179,21 +180,7 @@ main {
 }
 
 .secao-agendamento__campo:user-invalid {
-    background-color: #E8A9A1;
-    box-shadow: 0 0 0 2px #C0392B;
-}
-
-.secao-agendamento__campo:focus {
-    box-shadow: 0 0 0 2px #2E3A46;
-}
-
-.secao-agendamento__campo:focus::placeholder {
-    font-weight: 700;
-}
-
-.secao-agendamento__campo:focus:not(:placeholder-shown) {
-    background-color: #A1B5D8;
-    font-weight: 700;
+    background-color: #c03a2b9e;
 }
 
 .secao-agendamento__enviar {
@@ -214,32 +201,11 @@ main {
     transition: background-color 0.2s;
 }
 
-.secao-agendamento__enviar:hover {
-    background-color: #A1B5D8;
-    color: #2E3A46;
-}
-
-.secao-agendamento__enviar:active {
-    background-color: #2E3A46;
-    color: #FFFCF7;
-}
-
-.secao-agendamento__enviar:focus-visible {
-    outline: 3px solid #2E3A46;
-    outline-offset: 3px;
-}
-
-.secao-agendamento__formulario:invalid .secao-agendamento__enviar {
-    background-color: #C2D8B9;
-    color: #FFFCF7;
-    cursor: not-allowed;
-}
-
 .secao-contato {
     /* Dimensões */
     margin-top: 60px;
     width: 100%;
-    min-height: 85vh ;
+    min-height: 85vh;
 
     /*Posicionamento*/
     display: flex;
@@ -268,7 +234,7 @@ main {
 }
 
 .secao-contato__horario img {
-   /* Dimensões */
+    /* Dimensões */
     width: 100%;
     flex: 1;
     min-height: 0;
@@ -374,4 +340,91 @@ main {
 
     /* Posicionamento */
     display: block;
+}
+
+@media (max-width: 768px) {
+    html {
+        /* Dimensões */
+        overflow-x: hidden;
+    }
+
+    body {
+        /* Dimensões */
+        overflow-x: hidden;
+    }
+
+    .cabecalho {
+        /* Dimensões */
+        margin: 0;
+        height: auto;
+
+        /* Posicionamento */
+        flex-direction: column;
+        gap: 30px;
+
+    }
+
+    .barra-navegacao {
+        /* Dimensões */
+        width: 100%;
+    }
+
+    .barra-navegacao ul {
+        /* Posicionamento */
+        justify-content: space-around;
+
+        /* Textos */
+        font-size: 16px;
+    }
+
+    .secao-agendamento {
+        /* Dimensões */
+        width: 100%;
+        height: auto;
+    }
+
+    .secao-agendamento h1 {
+        /* Textos */
+        font-size: 48px;
+    }
+
+    .secao-agendamento__titulo h2 {
+        /* Textos */
+        font-size: 28px;
+    }
+
+    .secao-contato {
+        /* Dimensões */
+        height: auto;
+
+        /* Posicionamento */
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+    }
+
+    .secao-contato__horario {
+        /* Dimensões */
+        width: 80%;
+    }
+
+    .secao-contato__mapa {
+        /* Dimensões */
+        width: 100%;
+    }
+
+    .rodape {
+        /* Dimensões */
+        margin-top: 60px;
+    }
+
+    .rodape__barra p {
+        /* Textos */
+        font-size: 12px;
+    }
+
+    .rodape__redes img {
+        /* Dimensões */
+        width: 18px;
+    }
 }

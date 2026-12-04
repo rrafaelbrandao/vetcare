@@ -1,6 +1,7 @@
 html {
     /*   Estilos   */
-    scroll-behavior: smooth; /* Rolagem suave */
+    scroll-behavior: smooth;
+    /* Rolagem suave */
 }
 
 * {
@@ -10,7 +11,7 @@ html {
     box-sizing: border-box;
     font-family: "Nunito", sans-serif;
 }
- 
+
 body {
     /* Estilos */
     background-color: #FFFCF7;
@@ -61,7 +62,7 @@ body {
     flex-direction: row;
     align-items: center;
     justify-content: space-between;
-    
+
     /* Textos */
     list-style: none;
     font-weight: 400;
@@ -159,6 +160,14 @@ main {
     /* Estilos */
     background-color: #738290;
     border-radius: 10px;
+}
+
+.secao-principal a:hover {
+    /* Textos */
+    color: #2E3A46;
+
+    /* Estilos */
+    background-color: #A1B5D8;
 }
 
 .rodape {
@@ -312,4 +321,3 @@ main {
         width: 18px;
     }
 }
-
