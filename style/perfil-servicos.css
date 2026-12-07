@@ -90,6 +90,10 @@ main {
 }
 
 .secao-principal {
+    display: none;
+}
+
+.secao-principal:target {
     /* Dimensões */
     margin-top: 30px;
     width: 100%;
@@ -267,6 +271,10 @@ main {
     }
 
     .secao-principal {
+        display: none;
+    }
+
+    .secao-principal:target {
         /* Dimensões */
         margin-top: 60px;
         width: 100%;

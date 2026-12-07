@@ -1,6 +1,7 @@
 html {
     /*   Estilos   */
-    scroll-behavior: smooth; /* Rolagem suave */
+    scroll-behavior: smooth;
+    /* Rolagem suave */
 }
 
 * {
@@ -10,7 +11,7 @@ html {
     box-sizing: border-box;
     font-family: "Nunito", sans-serif;
 }
- 
+
 body {
     /* Estilos */
     background-color: #FFFCF7;
@@ -61,7 +62,7 @@ body {
     flex-direction: row;
     align-items: center;
     justify-content: space-between;
-    
+
     /* Textos */
     list-style: none;
     font-weight: 400;
@@ -279,6 +280,10 @@ main {
     }
 
     .secao-principal {
+        display: none;
+    }
+
+    .secao-principal:target {
         /* Dimensões */
         margin-top: 60px;
         width: 100%;
