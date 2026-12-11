@@ -210,6 +210,10 @@ main {
     /* Posicionamento*/
     display: flex;
     flex-direction: column;
+    gap: 12px;
+
+    /* Estilos */
+    background-color: #95ADD3;
 }
 
 .rodape__barra {
@@ -249,18 +253,91 @@ main {
 
 .rodape__redes img {
     /* Dimensões */
-    width: 36px;
+    width: 24px;
     height: auto;
 }
 
-.rodape__banner {
+.rodape__info {
+    /* Dimensões */
+    padding: 0 5% 16px;
+    background-color: #95ADD3;
+
+    /* Posicionamento */
+    display: flex;
+    flex-direction: row;
+    gap: 32px;
+
+    /* Textos */
+    color: #FFFCF7;
+}
+
+.rodape__info h3 {
+    /* Textos */
+    font-size: 18px;
+}
+
+.rodape__info p {
+    /* Textos */
+    font-size: 16px;
+}
+
+.rodape__info a {
+    /* Textos */
+    color: #FFFCF7;
+}
+
+.rodape__contato {
+    /* Dimensões */
+    flex: 1;
+
+    /* Posicionamento */
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+
+    /* Textos */
+    text-align: left;
+}
+
+.rodape__horario {
+    /* Dimensões */
+    flex: 1;
+
+    /* Posicionamento */
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+
+    /* Textos */
+    text-align: center;
+}
+
+.rodape__agendamento {
+    /* Dimensões */
+    flex: 1;
+
+    /* Posicionamento */
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+
+    /* Textos */
+    text-align: right;
+}
+
+.rodape__banner__desktop {
     /* Dimensões */
     width: 100%;
-    height: auto;
+    max-height: 100px;
     object-fit: cover;
 
     /* Posicionamento */
     display: block;
+}
+
+.rodape__banner__mobile {
+    /* Dimensões */
+    display: none;
 }
 
 @media (max-width: 768px) {
@@ -344,5 +421,25 @@ main {
     .rodape__redes img {
         /* Dimensões */
         width: 18px;
+    }
+
+    .rodape__info {
+        /* Dimensões */
+        display: none;
+    }
+
+    .rodape__banner__desktop {
+        /* Dimensões */
+        display: none;
+    }
+
+    .rodape__banner__mobile {
+        /* Dimensões */
+        width: 100%;
+        height: auto;
+        object-fit: cover;
+
+        /* Posicionamento */
+        display: block;
     }
 }
